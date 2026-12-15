@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Fraunces', serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    
+    background-color: rgb(223, 223, 223);
+
+    
+}
+
+.card{
+        width: 600px;
+        height: 400px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: white;
+        border-radius: 12px;
+    }
+
+.left{
+    width: 50%;
+    height: 100%;
+    
+
+    img{
+        width:100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-radius: 12px 0px 0px 12px;
+
+    }
+}
+
+.right{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 24px;
+
+    .product{
+        font-size: 14px;
+        text-transform: uppercase;  
+        font-weight: 700;
+        color: rgb(176, 176, 176);
+        margin-bottom: 16px;
+    }
+
+    .title{
+        font-size: 28px;
+        font-weight: 700;
+        color: rgb(34, 34, 34);
+        margin-bottom: 16px;
+    }
+
+    .description{
+        font-size: 14px;
+        color: rgb(176, 176, 176);
+        margin-bottom: 16px;
+    }
+
+    .price{
+        display: flex;
+        align-items: center;
+        margin-bottom: 16px;
+
+        .newPrice{
+            font-family: 'Fraunces', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: rgb(7, 226, 91);
+            margin-right: 16px;
+        }
+
+        .oldPrice{
+            font-size: 14px;
+            color: rgb(176, 176, 176);
+            text-decoration: line-through;
+        }
+    }
+
+    .btn{
+        width: 100%;
+        height: 48px;
+        background-color: rgb(7, 226, 91);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 700;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+
+        img{
+            margin-right: 8px;
+        }
+
+        &:hover{
+            background-color: rgb(6, 163, 66);
+        }
+
+        &:active{
+            background-color: rgb(6, 163, 66);
+        }
+    }
+
+}
+
+@media screen and (max-width: 768px){
+    .card{
+        width: 90%;
+        height: auto;
+        flex-direction: column;
+
+        .left{
+            width: 100%;
+            height: 200px;
+
+            img{
+                border-radius: 12px 12px 0px 0px;
+            }
+        }
+
+        .right{
+            width: 100%;
+            height: auto;
+            padding: 16px;
+        }
+    }
+}
