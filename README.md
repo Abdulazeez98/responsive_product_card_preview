@@ -12,6 +12,9 @@ A modern, responsive e-commerce product card component built with clean HTML5 an
 - HTML5 (Semantic markup)
 - CSS3 (Flexbox, Native Nesting, Media Queries)
 
+## Link
+<a href="https://abdulazeez98.github.io/responsive_product_card_preview/product_project/" >Product Project </a>
+
 ## Preview
 <img src='https://github.com/Abdulazeez98/responsive_product_card_preview/blob/main/images/FireShot%20Capture%20024%20-%20Product%20Preview%20-%20%5Babdulazeez98.github.io%5D.png?raw=true' alt='product preview'>
 
