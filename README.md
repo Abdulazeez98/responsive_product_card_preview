@@ -12,5 +12,9 @@ A modern, responsive e-commerce product card component built with clean HTML5 an
 - HTML5 (Semantic markup)
 - CSS3 (Flexbox, Native Nesting, Media Queries)
 
-## 💡 What I Learned
+## Preview
+
+
+
+## What I Learned
 Building this component reinforced key CSS concepts, including managing selector specificity, preventing image distortion with `object-fit: cover`, and structuring media queries for mobile-first responsiveness.
